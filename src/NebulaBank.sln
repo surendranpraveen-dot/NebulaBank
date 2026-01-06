@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NebulaBank.AccountService", "NebulaBank.AccountService\NebulaBank.AccountService.csproj", "{9301A6C5-49E9-47FF-B0F4-8BCECA1816D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NebulaBank.ApiGateway", "NebulaBank.ApiGateway\NebulaBank.ApiGateway.csproj", "{B7EF364B-98E5-4EAB-B6BE-7147F040E6C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NebulaBank.AuthService", "NebulaBank.AuthService\NebulaBank.AuthService.csproj", "{2502CA9C-ABFF-4D91-8390-51D6E3758CD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NebulaBank.NotificationService", "NebulaBank.NotificationService\NebulaBank.NotificationService.csproj", "{1A0EF44C-32D7-4714-B4C1-67A94D665CC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NebulaBank.SharedKernel", "NebulaBank.SharedKernel\NebulaBank.SharedKernel.csproj", "{C35F4CEA-8FA2-438E-A935-065CC3A23D1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NebulaBank.TransactionService", "NebulaBank.TransactionService\NebulaBank.TransactionService.csproj", "{A34E651D-6B66-4FD9-9E00-3F6BB0903BA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9301A6C5-49E9-47FF-B0F4-8BCECA1816D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9301A6C5-49E9-47FF-B0F4-8BCECA1816D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9301A6C5-49E9-47FF-B0F4-8BCECA1816D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9301A6C5-49E9-47FF-B0F4-8BCECA1816D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7EF364B-98E5-4EAB-B6BE-7147F040E6C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7EF364B-98E5-4EAB-B6BE-7147F040E6C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7EF364B-98E5-4EAB-B6BE-7147F040E6C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7EF364B-98E5-4EAB-B6BE-7147F040E6C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2502CA9C-ABFF-4D91-8390-51D6E3758CD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2502CA9C-ABFF-4D91-8390-51D6E3758CD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2502CA9C-ABFF-4D91-8390-51D6E3758CD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2502CA9C-ABFF-4D91-8390-51D6E3758CD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A0EF44C-32D7-4714-B4C1-67A94D665CC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A0EF44C-32D7-4714-B4C1-67A94D665CC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A0EF44C-32D7-4714-B4C1-67A94D665CC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A0EF44C-32D7-4714-B4C1-67A94D665CC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C35F4CEA-8FA2-438E-A935-065CC3A23D1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C35F4CEA-8FA2-438E-A935-065CC3A23D1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C35F4CEA-8FA2-438E-A935-065CC3A23D1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C35F4CEA-8FA2-438E-A935-065CC3A23D1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A34E651D-6B66-4FD9-9E00-3F6BB0903BA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A34E651D-6B66-4FD9-9E00-3F6BB0903BA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A34E651D-6B66-4FD9-9E00-3F6BB0903BA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A34E651D-6B66-4FD9-9E00-3F6BB0903BA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

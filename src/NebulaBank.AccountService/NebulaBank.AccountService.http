@@ -1,0 +1,6 @@
+@NebulaBank.AccountService_HostAddress = http://localhost:5109
+
+GET {{NebulaBank.AccountService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
